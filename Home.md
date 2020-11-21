@@ -3,6 +3,7 @@ Welcome to the Pause_server wiki!
 API 명세서
 
 ### BASE URL : http://sopkathon-pause.tk
+👆🏻 클릭해 보세요!😀
 
 ## user
 * [`/auth/signin` - 로그인](로그인)
