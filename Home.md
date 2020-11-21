@@ -1,4 +1,4 @@
-Welcome to the PAUSE_server wiki!
+Welcome to the Pause_server wiki!
 
 API 명세서
 
