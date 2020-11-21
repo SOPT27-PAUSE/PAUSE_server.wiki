@@ -10,7 +10,7 @@ API 명세서
 
 ## playlist
 * [`/playlist` - 플레이리스트 등록(서버 등록용)](플레이리스트등록-서버등록용)
-* [`/playlist?time={time} & category={category}` - 플레이리스트 조회](플레이리스트조회)
+* [`/playlist?playtime={playtime} & category={category}` - 플레이리스트 조회](플레이리스트조회)
 
 ## usage
 * [`/usage` - 이용시간(이용기록) 조회](이용시간(이용기록)조회)
