@@ -2,7 +2,7 @@ Welcome to the PAUSE_server wiki!
 
 API 명세서
 
-### BASE URL : 
+### BASE URL : http://13.209.121.249:3000
 
 ## user
 * [`/auth/signin` - 로그인](로그인)
